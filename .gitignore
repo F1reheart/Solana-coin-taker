@@ -1,0 +1,10 @@
+# Node.js dependencies
+node_modules/
+
+# Parcel build output and cache
+dist/
+.parcel-cache/
+
+# Optional: Ignore other common files if needed
+# .env  # For environment variables
+# *.log # Log files
