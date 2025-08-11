@@ -5,6 +5,12 @@ node_modules/
 dist/
 .parcel-cache/
 
+# Parcel cache
+.parcel-cache/
+
+# Git internal files (in case of nested repos)
+.git/
+
 # Optional: Ignore other common files if needed
 # .env  # For environment variables
 # *.log # Log files
